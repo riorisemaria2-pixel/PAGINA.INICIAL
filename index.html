@@ -133,6 +133,12 @@ button{
   <button class="btn" onclick="openLink('https://youtu.be/ucw5RrGjIJs',5)">Curtir</button>
 </div>
 
+<!-- NOVO BOTÃO WHATSAPP -->
+<div class="task" id="t6">
+  <span>🟢 Entrar no Grupo</span>
+  <button class="btn" onclick="openLink('https://chat.whatsapp.com/Bye9CWnyog5CggS0y6RxXA',6)">Entrar</button>
+</div>
+
 <button id="unlock" onclick="liberar()">🔒 Acesse o conteúdo</button>
 
 </div>
@@ -154,7 +160,7 @@ function openLink(link,id){
 }
 
 function check(){
-  if(progresso >= 5){
+  if(progresso >= 6){
     let btn = document.getElementById('unlock');
     btn.classList.add('active');
     btn.innerText = "🔓 Liberar acesso";
@@ -162,7 +168,7 @@ function check(){
 }
 
 function liberar(){
-  if(progresso >= 5){
+  if(progresso >= 6){
     window.location.href = "https://riorisemaria2-pixel.github.io/PAGINA-ESCOLHER/";
   }else{
     alert("Complete todas as tarefas!");
